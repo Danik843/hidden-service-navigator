@@ -7,6 +7,7 @@ venv/
 .env
 .runtime/
 *.pyc
+*.egg-info/
 artifacts/
 ingest/
 *.db
