@@ -1,0 +1,147 @@
+Metadata-Version: 2.4
+Name: hidden-service-miner
+Version: 0.1.0
+Summary: Explainable ROI-first prioritization for hidden government services
+Requires-Python: <3.14,>=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: joblib>=1.4.2
+Requires-Dist: numpy>=2.2.0
+Requires-Dist: onnx>=1.17.0
+Requires-Dist: onnxruntime>=1.20.0
+Requires-Dist: psycopg[binary]>=3.2.0
+Requires-Dist: python-dotenv>=1.0.1
+Requires-Dist: python-multipart>=0.0.9
+Requires-Dist: requests>=2.32.0
+Requires-Dist: scikit-learn>=1.6.0
+Requires-Dist: sqlalchemy>=2.0.38
+Requires-Dist: streamlit>=1.44.0
+Requires-Dist: uvicorn>=0.34.0
+
+# Hidden Service Miner
+
+Hidden Service Miner is a read-only MVP for `Gov4C / МЦРИАП`. It takes real public appeals, turns repeated request patterns into future typical services, shows nearby official services, and can now monitor new appeals every day on a rolling 30-day window.
+
+## Quick Start for Judges
+```powershell
+python -m pip install -e .
+python -c "from hidden_service_miner.pipeline import run_pipeline; run_pipeline()"
+streamlit run streamlit_app.py
+```
+
+Then open `http://localhost:8501`.
+
+What to check:
+- `Ежедневный мониторинг` shows what changed since the previous day.
+- `Будущие услуги` shows 5 future typical services from the frozen public snapshot.
+- every visible number opens a plain-language formula and source links
+- `Обращения по услуге` shows real appeals and official similar services
+- `Скачать файлы` gives the snapshot, source manifest, JSON summary, and CSV export
+
+## What Changed
+- `public_demo` now works in `source-backed only` mode
+- synthetic demo generation was removed from the public path
+- ROI, money, hours, proxy scores, and fallback process-cost numbers are not shown in the public MVP
+- all visible numbers come from real public records and keep source links
+- `internal_readonly` now supports daily monitoring runs with rolling-window service detection
+
+## Data Used
+- frozen public appeals snapshot from `dialog.egov.kz`
+- frozen source manifest with live URLs and local archive copies
+- official service references from `egov.kz`
+
+Repo-tracked public files:
+- `samples/public_appeals_snapshot.json`
+- `samples/public_sources_manifest.json`
+- `samples/public_source_archives/`
+
+## Modes
+### `public_demo`
+- reads only the frozen public snapshot
+- shows only source-backed numbers
+- blocks intake API
+
+### `internal_readonly`
+- accepts `JSON` or `CSV` batches shaped like `eOtinish`
+- stays read-only
+- does not expose ROI or process-cost outputs in this version
+
+## Main Files
+```text
+src/hidden_service_miner/
+  seed_data.py      frozen public snapshot + source manifest + service catalog
+  analysis.py       grouping of repeated requests and service matching
+  pipeline.py       source-backed summary build and exports
+  intake.py         batch parsing, validation, redaction
+  api.py            read-only FastAPI layer
+  repository.py     SQLite/Postgres persistence
+  types.py          typed contracts
+streamlit_app.py    simple Russian-language dashboard
+samples/            public snapshot and source archives
+tests/              unit and integration tests
+```
+
+## Outputs
+Running the pipeline writes:
+- `artifacts/analysis.json`
+- `artifacts/recommendations.json`
+- `artifacts/top5.csv`
+- `artifacts/hidden_service_miner.db`
+
+Running the monitoring cycle also writes:
+- `artifacts/daily-report-YYYY-MM-DD.json`
+- `artifacts/daily-report-YYYY-MM-DD.csv`
+- `artifacts/daily-report-latest.json`
+- `artifacts/daily-report-latest.csv`
+
+## API
+```bash
+uvicorn hidden_service_miner.api:app --host 0.0.0.0 --port 8000
+```
+
+Endpoints:
+- `POST /api/v1/intake/eotinish-batch`
+- `GET /api/v1/jobs/{job_id}`
+- `GET /api/v1/recommendations`
+- `GET /api/v1/recommendations/{candidate_id}`
+- `GET /api/v1/exports/top5.csv`
+- `GET /api/v1/monitoring/runs/latest`
+- `GET /api/v1/monitoring/runs/{run_id}`
+- `GET /api/v1/monitoring/reports/latest`
+- `GET /api/v1/monitoring/reports/{date}`
+- `GET /api/v1/monitoring/services/{candidate_id}/history`
+- `GET /healthz`
+- `GET /readyz`
+
+In `internal_readonly` mode intake requires:
+```text
+Authorization: Bearer <HSM_API_BEARER_TOKEN>
+```
+
+## Docker
+```bash
+docker compose --profile demo up --build
+```
+
+Then open `http://localhost:8501`.
+
+## Tests
+```bash
+python -m unittest discover -s tests -v
+```
+
+## Daily Monitoring
+Run one daily cycle manually:
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts/run_monitoring_cycle.ps1
+```
+
+Or:
+```bash
+python -m hidden_service_miner.monitoring_cli --run-date 2026-03-28
+```
+
+## Current Limits
+- the public demo uses a fixed frozen snapshot, not a live crawler
+- internal mode keeps batch upload, but public-source-only rules still limit what can be shown
+- official service links are stored with local archive copies because live pages can be unstable

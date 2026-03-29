@@ -1,0 +1,143 @@
+services:
+  demo-ui:
+    build: .
+    command: streamlit run streamlit_app.py --server.address=0.0.0.0 --server.port=8501
+    environment:
+      HSM_APP_MODE: public_demo
+      HSM_STORAGE_BACKEND: sqlite
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_PUBLIC_DEMO_LABEL: Только демонстрационные данные
+      HSM_PUBLIC_DEMO_URL: http://localhost:8501
+      HSM_SAMPLE_BATCH_PATH: /app/samples/sample_sanitized_eotinish_batch.json
+    volumes:
+      - ./.runtime/demo/artifacts:/app/artifacts
+    ports:
+      - "8501:8501"
+    profiles: ["demo"]
+
+  internal-lite-api:
+    build: .
+    command: uvicorn hidden_service_miner.api:app --host 0.0.0.0 --port 8000
+    environment:
+      HSM_APP_MODE: internal_readonly
+      HSM_STORAGE_BACKEND: sqlite
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_API_BEARER_TOKEN: secret-token
+      HSM_SAMPLE_BATCH_PATH: /app/samples/sample_sanitized_eotinish_batch.json
+      HSM_MONITORING_INPUT_MODE: batch
+      HSM_MONITORING_DAILY_DIR: /app/ingest/daily
+    volumes:
+      - ./.runtime/internal-lite/artifacts:/app/artifacts
+      - ./.runtime/internal-lite/ingest:/app/ingest/daily
+    ports:
+      - "8000:8000"
+    profiles: ["internal-lite"]
+
+  internal-lite-ui:
+    build: .
+    command: streamlit run streamlit_app.py --server.address=0.0.0.0 --server.port=8501
+    environment:
+      HSM_APP_MODE: internal_readonly
+      HSM_STORAGE_BACKEND: sqlite
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_API_BASE_URL: http://internal-lite-api:8000
+      HSM_API_BEARER_TOKEN: secret-token
+      HSM_SAMPLE_BATCH_PATH: /app/samples/sample_sanitized_eotinish_batch.json
+      HSM_MONITORING_INPUT_MODE: batch
+      HSM_MONITORING_DAILY_DIR: /app/ingest/daily
+    depends_on:
+      internal-lite-api:
+        condition: service_started
+    volumes:
+      - ./.runtime/internal-lite/artifacts:/app/artifacts
+      - ./.runtime/internal-lite/ingest:/app/ingest/daily
+    ports:
+      - "8501:8501"
+    profiles: ["internal-lite"]
+
+  deploy-api:
+    build: .
+    command: uvicorn hidden_service_miner.api:app --host 0.0.0.0 --port 8000
+    restart: unless-stopped
+    environment:
+      HSM_APP_MODE: internal_readonly
+      HSM_STORAGE_BACKEND: postgres
+      HSM_DATABASE_URL: postgresql+psycopg://postgres:postgres@postgres:5432/hsm
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_API_BEARER_TOKEN: secret-token
+      HSM_SAMPLE_BATCH_PATH: /app/samples/sample_sanitized_eotinish_batch.json
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./.runtime/deploy/artifacts:/app/artifacts
+    ports:
+      - "8000:8000"
+    profiles: ["deploy"]
+
+  deploy-ui:
+    build: .
+    command: streamlit run streamlit_app.py --server.address=0.0.0.0 --server.port=8501
+    restart: unless-stopped
+    environment:
+      HSM_APP_MODE: internal_readonly
+      HSM_STORAGE_BACKEND: sqlite
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_API_BASE_URL: http://deploy-api:8000
+      HSM_API_BEARER_TOKEN: secret-token
+      HSM_SAMPLE_BATCH_PATH: /app/samples/sample_sanitized_eotinish_batch.json
+      HSM_MONITORING_INPUT_MODE: both
+      HSM_MONITORING_DAILY_DIR: /app/ingest/daily
+    depends_on:
+      deploy-api:
+        condition: service_started
+    volumes:
+      - ./.runtime/deploy/artifacts:/app/artifacts
+      - ./.runtime/deploy/ingest:/app/ingest/daily
+    ports:
+      - "8501:8501"
+    profiles: ["deploy"]
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: hsm
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d hsm"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./.runtime/deploy/postgres:/var/lib/postgresql/data
+    profiles: ["deploy"]
+
+  monitoring-runner:
+    build: .
+    command: python -m hidden_service_miner.monitoring_cli
+    environment:
+      HSM_APP_MODE: internal_readonly
+      HSM_STORAGE_BACKEND: postgres
+      HSM_DATABASE_URL: postgresql+psycopg://postgres:postgres@postgres:5432/hsm
+      HSM_ARTIFACTS_DIR: /app/artifacts
+      HSM_SQLITE_PATH: /app/artifacts/hidden_service_miner.db
+      HSM_API_BEARER_TOKEN: secret-token
+      HSM_MONITORING_INPUT_MODE: batch
+      HSM_MONITORING_DAILY_DIR: /app/ingest/daily
+      HSM_MONITORING_RUN_TIME: "06:00"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./.runtime/deploy/artifacts:/app/artifacts
+      - ./.runtime/deploy/ingest:/app/ingest/daily
+    profiles: ["deploy"]

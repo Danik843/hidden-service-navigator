@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ruff_cache/
+.git/
+.coverage
+venv/
+.runtime/
+artifacts/
+ingest/
+deploy/
+scripts/
+tests/
+models/intent_split/training_runs/
+models/intent_split/eval_runs/

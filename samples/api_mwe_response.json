@@ -1,0 +1,1344 @@
+{
+  "success": true,
+  "items": [
+    {
+      "candidate_id": "education",
+      "cluster_id": "education",
+      "cluster_name": "Очередь в детский сад",
+      "future_service_name": "Проверка и восстановление очереди в детский сад",
+      "future_service_description": "Похожие обращения про очередь, статус и исчезновение записи.",
+      "source_theme_name": "education",
+      "coarse_theme_name": "education",
+      "intent_cluster_id": "education",
+      "intent_name": "Очередь в детский сад",
+      "cluster_label": "Нужна ручная проверка",
+      "gap_type": "Нужна ручная проверка",
+      "domain": "education",
+      "segment_mix": "B2C",
+      "owner_suggestion": "Управление образования Астаны",
+      "explanation": "Система отделила очередь и статус места от переводов между детскими садами. Внутри этой услуги собраны обращения только про сценарий: очередь в детский сад.",
+      "volume": 1,
+      "answered_request_count": 0,
+      "distinct_agency_count": 1,
+      "median_response_days": null,
+      "latest_question_date": "2026-01-20",
+      "matched_service_count": 2,
+      "matched_services": [
+        {
+          "service_id": "svc-education-kindergarten",
+          "name": "Очередь и перевод в детский сад",
+          "owner": "Министерство просвещения / местные акиматы",
+          "source_trace": {
+            "reference_id": "service-education-kindergarten",
+            "reference_type": "public_url",
+            "title": "Официальный источник: очередь в детский сад",
+            "url": "https://egov.kz/cms/ru/articles/2Fdetskiii_sad_rk",
+            "archive_path": "samples/public_source_archives/service-education-kindergarten.json",
+            "source_locator": "egov.kz > материал о постановке в очередь в детский сад",
+            "published_at": "2026-03-28",
+            "captured_at": "2026-03-28T03:40:00+05:00",
+            "excerpt": "Официальный материал eGov о постановке ребенка в очередь в детский сад."
+          }
+        },
+        {
+          "service_id": "svc-health-clinic",
+          "name": "Прикрепление к поликлинике и медицинские обращения",
+          "owner": "Министерство здравоохранения",
+          "source_trace": {
+            "reference_id": "service-health-clinic",
+            "reference_type": "public_url",
+            "title": "Официальный источник: прикрепление к поликлинике",
+            "url": "https://egov.kz/cms/ru/news/registration_outpatients",
+            "archive_path": "samples/public_source_archives/service-health-clinic.json",
+            "source_locator": "egov.kz > материал о прикреплении к поликлинике",
+            "published_at": "2026-03-28",
+            "captured_at": "2026-03-28T03:40:00+05:00",
+            "excerpt": "Официальный материал eGov о прикреплении к поликлинике и медицинских сервисах."
+          }
+        }
+      ],
+      "representative_requests": [
+        {
+          "request_id": "case-a7e459b1187a74c7",
+          "title": "Перенос очереди в детский сад после переезда",
+          "agency": "Управление образования Астаны",
+          "submitted_at": "2026-01-20",
+          "question_date": "2026-01-20",
+          "answer_date": null,
+          "has_answer": false,
+          "snippet": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН.",
+          "source_trace": {
+            "reference_id": "case-a7e459b1187a74c7",
+            "reference_type": "public_url",
+            "title": "Перенос очереди в детский сад после переезда",
+            "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+          }
+        }
+      ],
+      "representative_request_ids": [
+        "case-a7e459b1187a74c7"
+      ],
+      "source_case_hashes": [
+        "case-a7e459b1187a74c7"
+      ],
+      "source_channels": [
+        "portal"
+      ],
+      "top_terms": [
+        "переезда",
+        "перенос",
+        "очереди",
+        "детский",
+        "сад",
+        "очередь"
+      ],
+      "decision_basis": [
+        "локальная модель сначала делит широкую тему на конкретные сценарии",
+        "ранжирование идет по числу обращений и сроку ответа",
+        "оценка не использует деньги, часы и proxy-коэффициенты"
+      ],
+      "read_only_notice": "Система только подсказывает и ничего не меняет в государственных системах.",
+      "validation_requirements": [
+        "проверить сценарий на большем файле обращений",
+        "уточнить ведомство-владельца конкретного пути",
+        "проверить, можно ли закрыть сценарий доработкой существующей услуги"
+      ],
+      "source_trace": {
+        "trace_type": "candidate_source",
+        "candidate_id": "education",
+        "representative_requests": [
+          {
+            "reference_id": "case-a7e459b1187a74c7",
+            "reference_type": "public_url",
+            "title": "Перенос очереди в детский сад после переезда",
+            "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+          }
+        ]
+      },
+      "source_manifest_refs": [],
+      "service_source_refs": [
+        "service-education-kindergarten",
+        "service-health-clinic"
+      ],
+      "list_type": "fresh_signal",
+      "min_support_met": false,
+      "mixed_cluster_flag": false,
+      "split_reason": "Система отделила очередь и статус места от переводов между детскими садами.",
+      "naming_evidence": [
+        "Ребенок пропал из очереди в детский сад",
+        "Почему не движется очередь в детский сад",
+        "Перенос очереди в детский сад после переезда"
+      ],
+      "name_is_specific": true,
+      "split_method": "ml_primary",
+      "intent_model_version": "hsm-intent-20260329",
+      "ai_reason": "Локальная модель выделила сценарий 'Очередь в детский сад' по тексту обращения и широкой теме. Опорные примеры: Ребенок пропал из очереди в детский сад, Почему не движется очередь в детский сад.",
+      "prototype_titles": [
+        "Ребенок пропал из очереди в детский сад",
+        "Почему не движется очередь в детский сад"
+      ],
+      "calculation_traces": {
+        "volume": {
+          "trace_id": "education:volume",
+          "title": "Количество обращений в теме",
+          "value": 1,
+          "unit": "обращение",
+          "display_value": "1",
+          "formula": "Количество обращений в теме = сумма всех обращений по этой теме",
+          "numeric_formula": "Количество обращений в теме = 1 = 1",
+          "explanation": "Считаются все обращения из frozen snapshot, которые отнесены к одной теме.",
+          "source_inputs": [
+            {
+              "label": "Перенос очереди в детский сад после переезда",
+              "value": 1,
+              "unit": "обращение",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-a7e459b1187a74c7",
+                  "reference_type": "internal_trace",
+                  "title": "Перенос очереди в детский сад после переезда",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-a7e459b1187a74c7",
+              "reference_type": "internal_trace",
+              "title": "Перенос очереди в детский сад после переезда",
+              "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+            }
+          ]
+        },
+        "answered_request_count": {
+          "trace_id": "education:answered_request_count",
+          "title": "Сколько обращений уже получили ответ",
+          "value": 0,
+          "unit": "обращение",
+          "display_value": "0",
+          "formula": "Сколько обращений уже получили ответ = сумма обращений, где на странице есть официальный ответ",
+          "numeric_formula": "Сколько обращений уже получили ответ = 0 = 0",
+          "explanation": "Учитываются только страницы, где в публичной карточке обращения есть официальный ответ.",
+          "source_inputs": [
+            {
+              "label": "Перенос очереди в детский сад после переезда",
+              "value": 0,
+              "unit": "обращение",
+              "display_value": "0",
+              "source_refs": [
+                {
+                  "reference_id": "case-a7e459b1187a74c7",
+                  "reference_type": "internal_trace",
+                  "title": "Перенос очереди в детский сад после переезда",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-a7e459b1187a74c7",
+              "reference_type": "internal_trace",
+              "title": "Перенос очереди в детский сад после переезда",
+              "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+            }
+          ]
+        },
+        "distinct_agency_count": {
+          "trace_id": "education:distinct_agency_count",
+          "title": "Сколько разных ведомств встречается в теме",
+          "value": 1,
+          "unit": "ведомство",
+          "display_value": "1",
+          "formula": "Сколько разных ведомств встречается в теме = число разных ведомств среди обращений темы",
+          "numeric_formula": "Сколько разных ведомств встречается в теме = 1 = 1",
+          "explanation": "Если похожие обращения идут в разные ведомства, это признак запутанного пользовательского пути.",
+          "source_inputs": [
+            {
+              "label": "Управление образования Астаны",
+              "value": 1,
+              "unit": "ведомство",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-a7e459b1187a74c7",
+                  "reference_type": "internal_trace",
+                  "title": "Перенос очереди в детский сад после переезда",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-a7e459b1187a74c7",
+              "reference_type": "internal_trace",
+              "title": "Перенос очереди в детский сад после переезда",
+              "url": "https://dialog.egov.kz/blogs/all-questions/671679",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про очередь в детский сад",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН."
+            }
+          ]
+        },
+        "median_response_days": {
+          "trace_id": "education:median_response_days",
+          "title": "Типичный срок ответа",
+          "value": null,
+          "unit": "день",
+          "display_value": "нет данных",
+          "formula": "Типичный срок ответа = середина списка сроков ответа по обращениям темы",
+          "numeric_formula": "Типичный срок ответа = нет данных",
+          "explanation": "Берутся календарные дни между датой вопроса и датой ответа на странице обращения.",
+          "source_inputs": [],
+          "source_refs": []
+        },
+        "matched_service_count": {
+          "trace_id": "education:matched_service_count",
+          "title": "Сколько похожих официальных услуг найдено",
+          "value": 2,
+          "unit": "услуга",
+          "display_value": "2",
+          "formula": "Сколько похожих официальных услуг найдено = число официальных услуг, которые система сопоставила с темой",
+          "numeric_formula": "Сколько похожих официальных услуг найдено = 1 + 1 = 2",
+          "explanation": "Показываются только официальные страницы и реестр услуг eGov.",
+          "source_inputs": [
+            {
+              "label": "Очередь и перевод в детский сад",
+              "value": 1,
+              "unit": "услуга",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "service-education-kindergarten",
+                  "reference_type": "public_url",
+                  "title": "Официальный источник: очередь в детский сад",
+                  "url": "https://egov.kz/cms/ru/articles/2Fdetskiii_sad_rk",
+                  "archive_path": "samples/public_source_archives/service-education-kindergarten.json",
+                  "source_locator": "egov.kz > материал о постановке в очередь в детский сад",
+                  "published_at": "2026-03-28",
+                  "captured_at": "2026-03-28T03:40:00+05:00",
+                  "excerpt": "Официальный материал eGov о постановке ребенка в очередь в детский сад."
+                }
+              ]
+            },
+            {
+              "label": "Прикрепление к поликлинике и медицинские обращения",
+              "value": 1,
+              "unit": "услуга",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "service-health-clinic",
+                  "reference_type": "public_url",
+                  "title": "Официальный источник: прикрепление к поликлинике",
+                  "url": "https://egov.kz/cms/ru/news/registration_outpatients",
+                  "archive_path": "samples/public_source_archives/service-health-clinic.json",
+                  "source_locator": "egov.kz > материал о прикреплении к поликлинике",
+                  "published_at": "2026-03-28",
+                  "captured_at": "2026-03-28T03:40:00+05:00",
+                  "excerpt": "Официальный материал eGov о прикреплении к поликлинике и медицинских сервисах."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "service-education-kindergarten",
+              "reference_type": "public_url",
+              "title": "Официальный источник: очередь в детский сад",
+              "url": "https://egov.kz/cms/ru/articles/2Fdetskiii_sad_rk",
+              "archive_path": "samples/public_source_archives/service-education-kindergarten.json",
+              "source_locator": "egov.kz > материал о постановке в очередь в детский сад",
+              "published_at": "2026-03-28",
+              "captured_at": "2026-03-28T03:40:00+05:00",
+              "excerpt": "Официальный материал eGov о постановке ребенка в очередь в детский сад."
+            },
+            {
+              "reference_id": "service-health-clinic",
+              "reference_type": "public_url",
+              "title": "Официальный источник: прикрепление к поликлинике",
+              "url": "https://egov.kz/cms/ru/news/registration_outpatients",
+              "archive_path": "samples/public_source_archives/service-health-clinic.json",
+              "source_locator": "egov.kz > материал о прикреплении к поликлинике",
+              "published_at": "2026-03-28",
+              "captured_at": "2026-03-28T03:40:00+05:00",
+              "excerpt": "Официальный материал eGov о прикреплении к поликлинике и медицинских сервисах."
+            }
+          ]
+        }
+      },
+      "rank": 1
+    },
+    {
+      "candidate_id": "social",
+      "cluster_id": "social",
+      "cluster_name": "Опека и связанные выплаты",
+      "future_service_name": "Оформление опеки",
+      "future_service_description": "Похожие обращения про оформление опеки и выплат.",
+      "source_theme_name": "social",
+      "coarse_theme_name": "social",
+      "intent_cluster_id": "social",
+      "intent_name": "Опека и связанные выплаты",
+      "cluster_label": "Нужна ручная проверка",
+      "gap_type": "Нужна ручная проверка",
+      "domain": "social",
+      "segment_mix": "B2C",
+      "owner_suggestion": "Министерство труда и социальной защиты",
+      "explanation": "Система отделила оформление опеки от общих вопросов по пособиям. Внутри этой услуги собраны обращения только про сценарий: опека и связанные выплаты.",
+      "volume": 1,
+      "answered_request_count": 0,
+      "distinct_agency_count": 1,
+      "median_response_days": null,
+      "latest_question_date": "2026-01-19",
+      "matched_service_count": 1,
+      "matched_services": [
+        {
+          "service_id": "svc-social-support",
+          "name": "Пособия, опека и социальная помощь",
+          "owner": "Министерство труда и социальной защиты населения",
+          "source_trace": {
+            "reference_id": "service-social-support",
+            "reference_type": "public_url",
+            "title": "Официальный источник: пособия и социальная помощь",
+            "url": "https://egov.kz/cms/ru/articles/allowance",
+            "archive_path": "samples/public_source_archives/service-social-support.json",
+            "source_locator": "egov.kz > материал о пособиях и социальной поддержке",
+            "published_at": "2026-03-28",
+            "captured_at": "2026-03-28T03:40:00+05:00",
+            "excerpt": "Официальный материал eGov о пособиях, выплатах и социальной поддержке."
+          }
+        }
+      ],
+      "representative_requests": [
+        {
+          "request_id": "case-dd4ef43a9ab47c95",
+          "title": "Как оформить опекунство и пособие",
+          "agency": "Министерство труда и социальной защиты",
+          "submitted_at": "2026-01-19",
+          "question_date": "2026-01-19",
+          "answer_date": null,
+          "has_answer": false,
+          "snippet": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие.",
+          "source_trace": {
+            "reference_id": "case-dd4ef43a9ab47c95",
+            "reference_type": "public_url",
+            "title": "Как оформить опекунство и пособие",
+            "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+          }
+        }
+      ],
+      "representative_request_ids": [
+        "case-dd4ef43a9ab47c95"
+      ],
+      "source_case_hashes": [
+        "case-dd4ef43a9ab47c95"
+      ],
+      "source_channels": [
+        "portal"
+      ],
+      "top_terms": [
+        "оформить",
+        "опекунство",
+        "пособие",
+        "объяснить",
+        "одновременно",
+        "получить"
+      ],
+      "decision_basis": [
+        "локальная модель сначала делит широкую тему на конкретные сценарии",
+        "ранжирование идет по числу обращений и сроку ответа",
+        "оценка не использует деньги, часы и proxy-коэффициенты"
+      ],
+      "read_only_notice": "Система только подсказывает и ничего не меняет в государственных системах.",
+      "validation_requirements": [
+        "проверить сценарий на большем файле обращений",
+        "уточнить ведомство-владельца конкретного пути",
+        "проверить, можно ли закрыть сценарий доработкой существующей услуги"
+      ],
+      "source_trace": {
+        "trace_type": "candidate_source",
+        "candidate_id": "social",
+        "representative_requests": [
+          {
+            "reference_id": "case-dd4ef43a9ab47c95",
+            "reference_type": "public_url",
+            "title": "Как оформить опекунство и пособие",
+            "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+          }
+        ]
+      },
+      "source_manifest_refs": [],
+      "service_source_refs": [
+        "service-social-support"
+      ],
+      "list_type": "fresh_signal",
+      "min_support_met": false,
+      "mixed_cluster_flag": false,
+      "split_reason": "Система отделила оформление опеки от общих вопросов по пособиям.",
+      "naming_evidence": [
+        "Как оформить опеку",
+        "Опека над инвалидом",
+        "Как оформить опекунство и пособие"
+      ],
+      "name_is_specific": true,
+      "split_method": "ml_primary",
+      "intent_model_version": "hsm-intent-20260329",
+      "ai_reason": "Локальная модель выделила сценарий 'Опека и связанные выплаты' по тексту обращения и широкой теме. Опорные примеры: Как оформить опеку, Опека над инвалидом.",
+      "prototype_titles": [
+        "Как оформить опеку",
+        "Опека над инвалидом"
+      ],
+      "calculation_traces": {
+        "volume": {
+          "trace_id": "social:volume",
+          "title": "Количество обращений в теме",
+          "value": 1,
+          "unit": "обращение",
+          "display_value": "1",
+          "formula": "Количество обращений в теме = сумма всех обращений по этой теме",
+          "numeric_formula": "Количество обращений в теме = 1 = 1",
+          "explanation": "Считаются все обращения из frozen snapshot, которые отнесены к одной теме.",
+          "source_inputs": [
+            {
+              "label": "Как оформить опекунство и пособие",
+              "value": 1,
+              "unit": "обращение",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-dd4ef43a9ab47c95",
+                  "reference_type": "internal_trace",
+                  "title": "Как оформить опекунство и пособие",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-dd4ef43a9ab47c95",
+              "reference_type": "internal_trace",
+              "title": "Как оформить опекунство и пособие",
+              "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+            }
+          ]
+        },
+        "answered_request_count": {
+          "trace_id": "social:answered_request_count",
+          "title": "Сколько обращений уже получили ответ",
+          "value": 0,
+          "unit": "обращение",
+          "display_value": "0",
+          "formula": "Сколько обращений уже получили ответ = сумма обращений, где на странице есть официальный ответ",
+          "numeric_formula": "Сколько обращений уже получили ответ = 0 = 0",
+          "explanation": "Учитываются только страницы, где в публичной карточке обращения есть официальный ответ.",
+          "source_inputs": [
+            {
+              "label": "Как оформить опекунство и пособие",
+              "value": 0,
+              "unit": "обращение",
+              "display_value": "0",
+              "source_refs": [
+                {
+                  "reference_id": "case-dd4ef43a9ab47c95",
+                  "reference_type": "internal_trace",
+                  "title": "Как оформить опекунство и пособие",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-dd4ef43a9ab47c95",
+              "reference_type": "internal_trace",
+              "title": "Как оформить опекунство и пособие",
+              "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+            }
+          ]
+        },
+        "distinct_agency_count": {
+          "trace_id": "social:distinct_agency_count",
+          "title": "Сколько разных ведомств встречается в теме",
+          "value": 1,
+          "unit": "ведомство",
+          "display_value": "1",
+          "formula": "Сколько разных ведомств встречается в теме = число разных ведомств среди обращений темы",
+          "numeric_formula": "Сколько разных ведомств встречается в теме = 1 = 1",
+          "explanation": "Если похожие обращения идут в разные ведомства, это признак запутанного пользовательского пути.",
+          "source_inputs": [
+            {
+              "label": "Министерство труда и социальной защиты",
+              "value": 1,
+              "unit": "ведомство",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-dd4ef43a9ab47c95",
+                  "reference_type": "internal_trace",
+                  "title": "Как оформить опекунство и пособие",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-dd4ef43a9ab47c95",
+              "reference_type": "internal_trace",
+              "title": "Как оформить опекунство и пособие",
+              "url": "https://dialog.egov.kz/blogs/all-questions/668731",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про опекунство и пособие",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие."
+            }
+          ]
+        },
+        "median_response_days": {
+          "trace_id": "social:median_response_days",
+          "title": "Типичный срок ответа",
+          "value": null,
+          "unit": "день",
+          "display_value": "нет данных",
+          "formula": "Типичный срок ответа = середина списка сроков ответа по обращениям темы",
+          "numeric_formula": "Типичный срок ответа = нет данных",
+          "explanation": "Берутся календарные дни между датой вопроса и датой ответа на странице обращения.",
+          "source_inputs": [],
+          "source_refs": []
+        },
+        "matched_service_count": {
+          "trace_id": "social:matched_service_count",
+          "title": "Сколько похожих официальных услуг найдено",
+          "value": 1,
+          "unit": "услуга",
+          "display_value": "1",
+          "formula": "Сколько похожих официальных услуг найдено = число официальных услуг, которые система сопоставила с темой",
+          "numeric_formula": "Сколько похожих официальных услуг найдено = 1 = 1",
+          "explanation": "Показываются только официальные страницы и реестр услуг eGov.",
+          "source_inputs": [
+            {
+              "label": "Пособия, опека и социальная помощь",
+              "value": 1,
+              "unit": "услуга",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "service-social-support",
+                  "reference_type": "public_url",
+                  "title": "Официальный источник: пособия и социальная помощь",
+                  "url": "https://egov.kz/cms/ru/articles/allowance",
+                  "archive_path": "samples/public_source_archives/service-social-support.json",
+                  "source_locator": "egov.kz > материал о пособиях и социальной поддержке",
+                  "published_at": "2026-03-28",
+                  "captured_at": "2026-03-28T03:40:00+05:00",
+                  "excerpt": "Официальный материал eGov о пособиях, выплатах и социальной поддержке."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "service-social-support",
+              "reference_type": "public_url",
+              "title": "Официальный источник: пособия и социальная помощь",
+              "url": "https://egov.kz/cms/ru/articles/allowance",
+              "archive_path": "samples/public_source_archives/service-social-support.json",
+              "source_locator": "egov.kz > материал о пособиях и социальной поддержке",
+              "published_at": "2026-03-28",
+              "captured_at": "2026-03-28T03:40:00+05:00",
+              "excerpt": "Официальный материал eGov о пособиях, выплатах и социальной поддержке."
+            }
+          ]
+        }
+      },
+      "rank": 2
+    },
+    {
+      "candidate_id": "digital",
+      "cluster_id": "digital",
+      "cluster_name": "Доступ к ЭЦП и электронным услугам",
+      "future_service_name": "Восстановление доступа к ЭЦП и электронным услугам",
+      "future_service_description": "Похожие обращения про ЭЦП и вход в электронные сервисы.",
+      "source_theme_name": "digital",
+      "coarse_theme_name": "digital",
+      "intent_cluster_id": "digital",
+      "intent_name": "Доступ к ЭЦП и электронным услугам",
+      "cluster_label": "Нужна ручная проверка",
+      "gap_type": "Нужна ручная проверка",
+      "domain": "digital",
+      "segment_mix": "B2C",
+      "owner_suggestion": "Министерство цифрового развития",
+      "explanation": "Система собрала в один сценарий только обращения про ЭЦП и доступ. Внутри этой услуги собраны обращения только про сценарий: доступ к эцп и электронным услугам.",
+      "volume": 1,
+      "answered_request_count": 0,
+      "distinct_agency_count": 1,
+      "median_response_days": null,
+      "latest_question_date": "2026-01-18",
+      "matched_service_count": 1,
+      "matched_services": [
+        {
+          "service_id": "svc-digital-eds",
+          "name": "Получение электронной цифровой подписи",
+          "owner": "МЦРИАП / Gov4C",
+          "source_trace": {
+            "reference_id": "service-digital-eds",
+            "reference_type": "public_url",
+            "title": "Официальный источник: получение электронной цифровой подписи",
+            "url": "https://egov.kz/cms/ru/articles/ecp_fiz_lic",
+            "archive_path": "samples/public_source_archives/service-digital-eds.json",
+            "source_locator": "egov.kz > статья об электронной цифровой подписи",
+            "published_at": "2026-03-28",
+            "captured_at": "2026-03-28T03:40:00+05:00",
+            "excerpt": "Официальный материал eGov о получении электронной цифровой подписи и цифровом доступе к услугам."
+          }
+        }
+      ],
+      "representative_requests": [
+        {
+          "request_id": "case-e629668a2c39bb8d",
+          "title": "Не выпускается ЭЦП онлайн",
+          "agency": "Министерство цифрового развития",
+          "submitted_at": "2026-01-18",
+          "question_date": "2026-01-18",
+          "answer_date": null,
+          "has_answer": false,
+          "snippet": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН.",
+          "source_trace": {
+            "reference_id": "case-e629668a2c39bb8d",
+            "reference_type": "public_url",
+            "title": "Не выпускается ЭЦП онлайн",
+            "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+          }
+        }
+      ],
+      "representative_request_ids": [
+        "case-e629668a2c39bb8d"
+      ],
+      "source_case_hashes": [
+        "case-e629668a2c39bb8d"
+      ],
+      "source_channels": [
+        "portal"
+      ],
+      "top_terms": [
+        "эцп",
+        "выпускается",
+        "система",
+        "позволяет",
+        "выпустить",
+        "визита"
+      ],
+      "decision_basis": [
+        "локальная модель сначала делит широкую тему на конкретные сценарии",
+        "ранжирование идет по числу обращений и сроку ответа",
+        "оценка не использует деньги, часы и proxy-коэффициенты"
+      ],
+      "read_only_notice": "Система только подсказывает и ничего не меняет в государственных системах.",
+      "validation_requirements": [
+        "проверить сценарий на большем файле обращений",
+        "уточнить ведомство-владельца конкретного пути",
+        "проверить, можно ли закрыть сценарий доработкой существующей услуги"
+      ],
+      "source_trace": {
+        "trace_type": "candidate_source",
+        "candidate_id": "digital",
+        "representative_requests": [
+          {
+            "reference_id": "case-e629668a2c39bb8d",
+            "reference_type": "public_url",
+            "title": "Не выпускается ЭЦП онлайн",
+            "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+          }
+        ]
+      },
+      "source_manifest_refs": [],
+      "service_source_refs": [
+        "service-digital-eds"
+      ],
+      "list_type": "fresh_signal",
+      "min_support_met": false,
+      "mixed_cluster_flag": false,
+      "split_reason": "Система собрала в один сценарий только обращения про ЭЦП и доступ.",
+      "naming_evidence": [
+        "Не выпускается ЭЦП онлайн"
+      ],
+      "name_is_specific": true,
+      "split_method": "rule_fallback",
+      "intent_model_version": "hsm-intent-20260329",
+      "ai_reason": "Сработал запасной контур. Система оперлась на ключевые слова и широкую тему, потому что ML-предсказание было недостаточно уверенным.",
+      "prototype_titles": [],
+      "calculation_traces": {
+        "volume": {
+          "trace_id": "digital:volume",
+          "title": "Количество обращений в теме",
+          "value": 1,
+          "unit": "обращение",
+          "display_value": "1",
+          "formula": "Количество обращений в теме = сумма всех обращений по этой теме",
+          "numeric_formula": "Количество обращений в теме = 1 = 1",
+          "explanation": "Считаются все обращения из frozen snapshot, которые отнесены к одной теме.",
+          "source_inputs": [
+            {
+              "label": "Не выпускается ЭЦП онлайн",
+              "value": 1,
+              "unit": "обращение",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-e629668a2c39bb8d",
+                  "reference_type": "internal_trace",
+                  "title": "Не выпускается ЭЦП онлайн",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-e629668a2c39bb8d",
+              "reference_type": "internal_trace",
+              "title": "Не выпускается ЭЦП онлайн",
+              "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+            }
+          ]
+        },
+        "answered_request_count": {
+          "trace_id": "digital:answered_request_count",
+          "title": "Сколько обращений уже получили ответ",
+          "value": 0,
+          "unit": "обращение",
+          "display_value": "0",
+          "formula": "Сколько обращений уже получили ответ = сумма обращений, где на странице есть официальный ответ",
+          "numeric_formula": "Сколько обращений уже получили ответ = 0 = 0",
+          "explanation": "Учитываются только страницы, где в публичной карточке обращения есть официальный ответ.",
+          "source_inputs": [
+            {
+              "label": "Не выпускается ЭЦП онлайн",
+              "value": 0,
+              "unit": "обращение",
+              "display_value": "0",
+              "source_refs": [
+                {
+                  "reference_id": "case-e629668a2c39bb8d",
+                  "reference_type": "internal_trace",
+                  "title": "Не выпускается ЭЦП онлайн",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-e629668a2c39bb8d",
+              "reference_type": "internal_trace",
+              "title": "Не выпускается ЭЦП онлайн",
+              "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+            }
+          ]
+        },
+        "distinct_agency_count": {
+          "trace_id": "digital:distinct_agency_count",
+          "title": "Сколько разных ведомств встречается в теме",
+          "value": 1,
+          "unit": "ведомство",
+          "display_value": "1",
+          "formula": "Сколько разных ведомств встречается в теме = число разных ведомств среди обращений темы",
+          "numeric_formula": "Сколько разных ведомств встречается в теме = 1 = 1",
+          "explanation": "Если похожие обращения идут в разные ведомства, это признак запутанного пользовательского пути.",
+          "source_inputs": [
+            {
+              "label": "Министерство цифрового развития",
+              "value": 1,
+              "unit": "ведомство",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-e629668a2c39bb8d",
+                  "reference_type": "internal_trace",
+                  "title": "Не выпускается ЭЦП онлайн",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-e629668a2c39bb8d",
+              "reference_type": "internal_trace",
+              "title": "Не выпускается ЭЦП онлайн",
+              "url": "https://dialog.egov.kz/blogs/all-questions/713848",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про ЭЦП",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН."
+            }
+          ]
+        },
+        "median_response_days": {
+          "trace_id": "digital:median_response_days",
+          "title": "Типичный срок ответа",
+          "value": null,
+          "unit": "день",
+          "display_value": "нет данных",
+          "formula": "Типичный срок ответа = середина списка сроков ответа по обращениям темы",
+          "numeric_formula": "Типичный срок ответа = нет данных",
+          "explanation": "Берутся календарные дни между датой вопроса и датой ответа на странице обращения.",
+          "source_inputs": [],
+          "source_refs": []
+        },
+        "matched_service_count": {
+          "trace_id": "digital:matched_service_count",
+          "title": "Сколько похожих официальных услуг найдено",
+          "value": 1,
+          "unit": "услуга",
+          "display_value": "1",
+          "formula": "Сколько похожих официальных услуг найдено = число официальных услуг, которые система сопоставила с темой",
+          "numeric_formula": "Сколько похожих официальных услуг найдено = 1 = 1",
+          "explanation": "Показываются только официальные страницы и реестр услуг eGov.",
+          "source_inputs": [
+            {
+              "label": "Получение электронной цифровой подписи",
+              "value": 1,
+              "unit": "услуга",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "service-digital-eds",
+                  "reference_type": "public_url",
+                  "title": "Официальный источник: получение электронной цифровой подписи",
+                  "url": "https://egov.kz/cms/ru/articles/ecp_fiz_lic",
+                  "archive_path": "samples/public_source_archives/service-digital-eds.json",
+                  "source_locator": "egov.kz > статья об электронной цифровой подписи",
+                  "published_at": "2026-03-28",
+                  "captured_at": "2026-03-28T03:40:00+05:00",
+                  "excerpt": "Официальный материал eGov о получении электронной цифровой подписи и цифровом доступе к услугам."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "service-digital-eds",
+              "reference_type": "public_url",
+              "title": "Официальный источник: получение электронной цифровой подписи",
+              "url": "https://egov.kz/cms/ru/articles/ecp_fiz_lic",
+              "archive_path": "samples/public_source_archives/service-digital-eds.json",
+              "source_locator": "egov.kz > статья об электронной цифровой подписи",
+              "published_at": "2026-03-28",
+              "captured_at": "2026-03-28T03:40:00+05:00",
+              "excerpt": "Официальный материал eGov о получении электронной цифровой подписи и цифровом доступе к услугам."
+            }
+          ]
+        }
+      },
+      "rank": 3
+    },
+    {
+      "candidate_id": "business",
+      "cluster_id": "business",
+      "cluster_name": "Регистрация обязательств и договоров",
+      "future_service_name": "Регистрация обязательств и договоров",
+      "future_service_description": "Похожие обращения про регистрацию договоров и обязательств.",
+      "source_theme_name": "business",
+      "coarse_theme_name": "business",
+      "intent_cluster_id": "business",
+      "intent_name": "Регистрация обязательств и договоров",
+      "cluster_label": "Нужна ручная проверка",
+      "gap_type": "Нужна ручная проверка",
+      "domain": "business",
+      "segment_mix": "B2B",
+      "owner_suggestion": "Министерство финансов",
+      "explanation": "Система отделила регистрацию обязательств от вопросов по обеспечению договора. Внутри этой услуги собраны обращения только про сценарий: регистрация обязательств и договоров.",
+      "volume": 1,
+      "answered_request_count": 0,
+      "distinct_agency_count": 1,
+      "median_response_days": null,
+      "latest_question_date": "2026-01-17",
+      "matched_service_count": 1,
+      "matched_services": [
+        {
+          "service_id": "svc-business-procurement",
+          "name": "Госзакупки и регистрация обязательств",
+          "owner": "Министерство финансов / казначейство",
+          "source_trace": {
+            "reference_id": "service-business-procurement",
+            "reference_type": "public_url",
+            "title": "Официальный источник: реестр государственных услуг",
+            "url": "https://egov.kz/cms/ru/articles/register_public_services",
+            "archive_path": "samples/public_source_archives/service-business-procurement.json",
+            "source_locator": "egov.kz > реестр государственных услуг",
+            "published_at": "2026-03-28",
+            "captured_at": "2026-03-28T03:40:00+05:00",
+            "excerpt": "Официальный реестр eGov, который можно использовать для проверки близких услуг и официальных маршрутов."
+          }
+        }
+      ],
+      "representative_requests": [
+        {
+          "request_id": "case-c7e171790c014616",
+          "title": "Регистрация поставщика для госзакупок",
+          "agency": "Министерство финансов",
+          "submitted_at": "2026-01-17",
+          "question_date": "2026-01-17",
+          "answer_date": null,
+          "has_answer": false,
+          "snippet": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках.",
+          "source_trace": {
+            "reference_id": "case-c7e171790c014616",
+            "reference_type": "public_url",
+            "title": "Регистрация поставщика для госзакупок",
+            "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про госзакупки",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+          }
+        }
+      ],
+      "representative_request_ids": [
+        "case-c7e171790c014616"
+      ],
+      "source_case_hashes": [
+        "case-c7e171790c014616"
+      ],
+      "source_channels": [
+        "portal"
+      ],
+      "top_terms": [
+        "поставщика",
+        "регистрация",
+        "госзакупок",
+        "малому",
+        "бизнесу",
+        "сложно"
+      ],
+      "decision_basis": [
+        "локальная модель сначала делит широкую тему на конкретные сценарии",
+        "ранжирование идет по числу обращений и сроку ответа",
+        "оценка не использует деньги, часы и proxy-коэффициенты"
+      ],
+      "read_only_notice": "Система только подсказывает и ничего не меняет в государственных системах.",
+      "validation_requirements": [
+        "проверить сценарий на большем файле обращений",
+        "уточнить ведомство-владельца конкретного пути",
+        "проверить, можно ли закрыть сценарий доработкой существующей услуги"
+      ],
+      "source_trace": {
+        "trace_type": "candidate_source",
+        "candidate_id": "business",
+        "representative_requests": [
+          {
+            "reference_id": "case-c7e171790c014616",
+            "reference_type": "public_url",
+            "title": "Регистрация поставщика для госзакупок",
+            "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+            "archive_path": null,
+            "source_locator": "dialog.egov.kz > обращение про госзакупки",
+            "published_at": null,
+            "captured_at": null,
+            "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+          }
+        ]
+      },
+      "source_manifest_refs": [],
+      "service_source_refs": [
+        "service-business-procurement"
+      ],
+      "list_type": "fresh_signal",
+      "min_support_met": false,
+      "mixed_cluster_flag": false,
+      "split_reason": "Система отделила регистрацию обязательств от вопросов по обеспечению договора.",
+      "naming_evidence": [
+        "Регистрация поставщика для госзакупок"
+      ],
+      "name_is_specific": true,
+      "split_method": "rule_fallback",
+      "intent_model_version": "hsm-intent-20260329",
+      "ai_reason": "Сработал запасной контур. Система оперлась на ключевые слова и широкую тему, потому что ML-предсказание было недостаточно уверенным.",
+      "prototype_titles": [],
+      "calculation_traces": {
+        "volume": {
+          "trace_id": "business:volume",
+          "title": "Количество обращений в теме",
+          "value": 1,
+          "unit": "обращение",
+          "display_value": "1",
+          "formula": "Количество обращений в теме = сумма всех обращений по этой теме",
+          "numeric_formula": "Количество обращений в теме = 1 = 1",
+          "explanation": "Считаются все обращения из frozen snapshot, которые отнесены к одной теме.",
+          "source_inputs": [
+            {
+              "label": "Регистрация поставщика для госзакупок",
+              "value": 1,
+              "unit": "обращение",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-c7e171790c014616",
+                  "reference_type": "internal_trace",
+                  "title": "Регистрация поставщика для госзакупок",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про госзакупки",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-c7e171790c014616",
+              "reference_type": "internal_trace",
+              "title": "Регистрация поставщика для госзакупок",
+              "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про госзакупки",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+            }
+          ]
+        },
+        "answered_request_count": {
+          "trace_id": "business:answered_request_count",
+          "title": "Сколько обращений уже получили ответ",
+          "value": 0,
+          "unit": "обращение",
+          "display_value": "0",
+          "formula": "Сколько обращений уже получили ответ = сумма обращений, где на странице есть официальный ответ",
+          "numeric_formula": "Сколько обращений уже получили ответ = 0 = 0",
+          "explanation": "Учитываются только страницы, где в публичной карточке обращения есть официальный ответ.",
+          "source_inputs": [
+            {
+              "label": "Регистрация поставщика для госзакупок",
+              "value": 0,
+              "unit": "обращение",
+              "display_value": "0",
+              "source_refs": [
+                {
+                  "reference_id": "case-c7e171790c014616",
+                  "reference_type": "internal_trace",
+                  "title": "Регистрация поставщика для госзакупок",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про госзакупки",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-c7e171790c014616",
+              "reference_type": "internal_trace",
+              "title": "Регистрация поставщика для госзакупок",
+              "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про госзакупки",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+            }
+          ]
+        },
+        "distinct_agency_count": {
+          "trace_id": "business:distinct_agency_count",
+          "title": "Сколько разных ведомств встречается в теме",
+          "value": 1,
+          "unit": "ведомство",
+          "display_value": "1",
+          "formula": "Сколько разных ведомств встречается в теме = число разных ведомств среди обращений темы",
+          "numeric_formula": "Сколько разных ведомств встречается в теме = 1 = 1",
+          "explanation": "Если похожие обращения идут в разные ведомства, это признак запутанного пользовательского пути.",
+          "source_inputs": [
+            {
+              "label": "Министерство финансов",
+              "value": 1,
+              "unit": "ведомство",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "case-c7e171790c014616",
+                  "reference_type": "internal_trace",
+                  "title": "Регистрация поставщика для госзакупок",
+                  "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+                  "archive_path": null,
+                  "source_locator": "dialog.egov.kz > обращение про госзакупки",
+                  "published_at": null,
+                  "captured_at": null,
+                  "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "case-c7e171790c014616",
+              "reference_type": "internal_trace",
+              "title": "Регистрация поставщика для госзакупок",
+              "url": "https://dialog.egov.kz/blogs/all-questions/700716",
+              "archive_path": null,
+              "source_locator": "dialog.egov.kz > обращение про госзакупки",
+              "published_at": null,
+              "captured_at": null,
+              "excerpt": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках."
+            }
+          ]
+        },
+        "median_response_days": {
+          "trace_id": "business:median_response_days",
+          "title": "Типичный срок ответа",
+          "value": null,
+          "unit": "день",
+          "display_value": "нет данных",
+          "formula": "Типичный срок ответа = середина списка сроков ответа по обращениям темы",
+          "numeric_formula": "Типичный срок ответа = нет данных",
+          "explanation": "Берутся календарные дни между датой вопроса и датой ответа на странице обращения.",
+          "source_inputs": [],
+          "source_refs": []
+        },
+        "matched_service_count": {
+          "trace_id": "business:matched_service_count",
+          "title": "Сколько похожих официальных услуг найдено",
+          "value": 1,
+          "unit": "услуга",
+          "display_value": "1",
+          "formula": "Сколько похожих официальных услуг найдено = число официальных услуг, которые система сопоставила с темой",
+          "numeric_formula": "Сколько похожих официальных услуг найдено = 1 = 1",
+          "explanation": "Показываются только официальные страницы и реестр услуг eGov.",
+          "source_inputs": [
+            {
+              "label": "Госзакупки и регистрация обязательств",
+              "value": 1,
+              "unit": "услуга",
+              "display_value": "1",
+              "source_refs": [
+                {
+                  "reference_id": "service-business-procurement",
+                  "reference_type": "public_url",
+                  "title": "Официальный источник: реестр государственных услуг",
+                  "url": "https://egov.kz/cms/ru/articles/register_public_services",
+                  "archive_path": "samples/public_source_archives/service-business-procurement.json",
+                  "source_locator": "egov.kz > реестр государственных услуг",
+                  "published_at": "2026-03-28",
+                  "captured_at": "2026-03-28T03:40:00+05:00",
+                  "excerpt": "Официальный реестр eGov, который можно использовать для проверки близких услуг и официальных маршрутов."
+                }
+              ]
+            }
+          ],
+          "source_refs": [
+            {
+              "reference_id": "service-business-procurement",
+              "reference_type": "public_url",
+              "title": "Официальный источник: реестр государственных услуг",
+              "url": "https://egov.kz/cms/ru/articles/register_public_services",
+              "archive_path": "samples/public_source_archives/service-business-procurement.json",
+              "source_locator": "egov.kz > реестр государственных услуг",
+              "published_at": "2026-03-28",
+              "captured_at": "2026-03-28T03:40:00+05:00",
+              "excerpt": "Официальный реестр eGov, который можно использовать для проверки близких услуг и официальных маршрутов."
+            }
+          ]
+        }
+      },
+      "rank": 4
+    }
+  ],
+  "job": {
+    "job_id": "d2c46d14-a384-4de1-80ce-b7a076bebc66",
+    "mode": "internal_readonly",
+    "source_system": "eotinish_file_batch",
+    "actor": "judge",
+    "status": "completed",
+    "total_records": 4,
+    "accepted_records": 4,
+    "rejected_records": 0,
+    "redacted_records": 0,
+    "deduped_records": 4,
+    "artifact_version": "hsm-public-1:2026-03-29T16:22:47+00:00",
+    "input_filename": "api_mwe_request.json",
+    "error_message": null,
+    "created_at": "2026-03-29T16:22:47+00:00",
+    "completed_at": "2026-03-29T16:22:47+00:00"
+  },
+  "source_list": "fresh_signals"
+}

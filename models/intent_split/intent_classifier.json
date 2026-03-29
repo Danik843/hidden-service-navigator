@@ -1,0 +1,7 @@
+{
+  "model_version": "hsm-intent-20260329",
+  "embedding_model_path": "C:\\AI for Government\\models\\embeddings\\hsm_chargram_projector.onnx",
+  "intent_model_path": "C:\\AI for Government\\models\\intent_split\\intent_classifier.joblib",
+  "label_count": 13,
+  "training_row_count": 26
+}

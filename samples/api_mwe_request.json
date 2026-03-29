@@ -1,0 +1,84 @@
+[
+  {
+    "external_case_id": "SAN-001",
+    "submitted_at": "2026-01-20",
+    "agency_code": "EDU",
+    "agency_name": "Управление образования Астаны",
+    "applicant_type": "individual",
+    "channel": "portal",
+    "theme": "education",
+    "status": "new",
+    "due_at": "2026-01-30",
+    "title": "Перенос очереди в детский сад после переезда",
+    "body": "После переезда очередь в садик не переносится автоматически, пользователя направляют в ЦОН.",
+    "has_attachments": false,
+    "attachment_types": [],
+    "source_system": "eOtinish",
+    "metadata": {
+      "source_url": "https://dialog.egov.kz/blogs/all-questions/671679",
+      "source_locator": "dialog.egov.kz > обращение про очередь в детский сад"
+    }
+  },
+  {
+    "external_case_id": "SAN-002",
+    "submitted_at": "2026-01-19",
+    "agency_code": "SOC",
+    "agency_name": "Министерство труда и социальной защиты",
+    "applicant_type": "individual",
+    "channel": "portal",
+    "theme": "social",
+    "status": "in_review",
+    "due_at": "2026-01-29",
+    "title": "Как оформить опекунство и пособие",
+    "body": "Прошу объяснить, как одновременно оформить опекунство и получить положенное пособие.",
+    "has_attachments": true,
+    "attachment_types": [
+      "pdf"
+    ],
+    "source_system": "eOtinish",
+    "metadata": {
+      "source_url": "https://dialog.egov.kz/blogs/all-questions/668731",
+      "source_locator": "dialog.egov.kz > обращение про опекунство и пособие"
+    }
+  },
+  {
+    "external_case_id": "SAN-003",
+    "submitted_at": "2026-01-18",
+    "agency_code": "DIG",
+    "agency_name": "Министерство цифрового развития",
+    "applicant_type": "individual",
+    "channel": "portal",
+    "theme": "digital",
+    "status": "new",
+    "due_at": "2026-01-28",
+    "title": "Не выпускается ЭЦП онлайн",
+    "body": "Система не позволяет выпустить ЭЦП онлайн без визита в ЦОН.",
+    "has_attachments": false,
+    "attachment_types": [],
+    "source_system": "eOtinish",
+    "metadata": {
+      "source_url": "https://dialog.egov.kz/blogs/all-questions/713848",
+      "source_locator": "dialog.egov.kz > обращение про ЭЦП"
+    }
+  },
+  {
+    "external_case_id": "SAN-004",
+    "submitted_at": "2026-01-17",
+    "agency_code": "BUS",
+    "agency_name": "Министерство финансов",
+    "applicant_type": "business",
+    "channel": "portal",
+    "theme": "business",
+    "status": "new",
+    "due_at": "2026-01-27",
+    "title": "Регистрация поставщика для госзакупок",
+    "body": "Малому бизнесу сложно пройти регистрацию поставщика для участия в госзакупках.",
+    "has_attachments": false,
+    "attachment_types": [],
+    "source_system": "eOtinish",
+    "metadata": {
+      "source_url": "https://dialog.egov.kz/blogs/all-questions/700716",
+      "source_locator": "dialog.egov.kz > обращение про госзакупки"
+    }
+  }
+]

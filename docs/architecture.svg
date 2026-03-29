@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="360" viewBox="0 0 1120 360">
+  <defs>
+    <style>
+      .title { font: 700 26px Arial, sans-serif; fill: #122033; }
+      .label { font: 700 18px Arial, sans-serif; fill: #122033; }
+      .text { font: 15px Arial, sans-serif; fill: #22324d; }
+      .box { fill: #f7f9fc; stroke: #2952a3; stroke-width: 2; rx: 18; ry: 18; }
+      .accent { fill: #e8f0ff; stroke: #2952a3; stroke-width: 2; rx: 18; ry: 18; }
+      .arrow { stroke: #2952a3; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2952a3"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="42" class="title">Hidden Service Miner: архитектура решения</text>
+
+  <rect x="30" y="90" width="180" height="170" class="box"/>
+  <text x="55" y="125" class="label">Источники</text>
+  <text x="50" y="155" class="text">Публичные обращения</text>
+  <text x="50" y="180" class="text">Каталог услуг</text>
+  <text x="50" y="205" class="text">Label set для AI</text>
+
+  <rect x="250" y="90" width="190" height="170" class="box"/>
+  <text x="292" y="125" class="label">Intake</text>
+  <text x="270" y="155" class="text">Валидация</text>
+  <text x="270" y="180" class="text">Обезличивание</text>
+  <text x="270" y="205" class="text">Нормализация</text>
+
+  <rect x="480" y="90" width="200" height="170" class="accent"/>
+  <text x="553" y="125" class="label">AI-слой</text>
+  <text x="500" y="155" class="text">Локальные ONNX эмбеддинги</text>
+  <text x="500" y="180" class="text">Intent classifier</text>
+  <text x="500" y="205" class="text">Rule fallback</text>
+
+  <rect x="720" y="90" width="180" height="170" class="box"/>
+  <text x="757" y="125" class="label">Аналитика</text>
+  <text x="740" y="155" class="text">Split широкой темы</text>
+  <text x="740" y="180" class="text">Подбор сценария</text>
+  <text x="740" y="205" class="text">Матчинг услуг</text>
+
+  <rect x="940" y="90" width="150" height="170" class="box"/>
+  <text x="972" y="125" class="label">Выдача</text>
+  <text x="960" y="155" class="text">FastAPI</text>
+  <text x="960" y="180" class="text">JSON exports</text>
+  <text x="960" y="205" class="text">Streamlit</text>
+
+  <path d="M210 175 L250 175" class="arrow"/>
+  <path d="M440 175 L480 175" class="arrow"/>
+  <path d="M680 175 L720 175" class="arrow"/>
+  <path d="M900 175 L940 175" class="arrow"/>
+
+  <text x="35" y="315" class="text">Read-only: система ничего не меняет в госИС и не принимает финальное решение.</text>
+  <text x="35" y="338" class="text">Все видимые числа и источники остаются трассируемыми к реальным данным.</text>
+</svg>
