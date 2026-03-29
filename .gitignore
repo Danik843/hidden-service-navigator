@@ -18,3 +18,7 @@ ingest/
 *.jpeg
 *.webp
 *.log
+deploy/
+scripts/*
+!scripts/docker-clean.ps1
+!scripts/docker-clean.sh
